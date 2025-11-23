@@ -1,0 +1,59 @@
+{
+  "type": "TeamState",
+  "version": "1.0.0",
+  "agent_states": {
+    "assistant_agent": {
+      "type": "ChatAgentContainerState",
+      "version": "1.0.0",
+      "agent_state": {
+        "type": "AssistantAgentState",
+        "version": "1.0.0",
+        "llm_context": {
+          "messages": [
+            {
+              "content": "Write a beautiful poem 3-line about lake tangayika",
+              "source": "user",
+              "type": "UserMessage"
+            },
+            {
+              "content": "Here's a 3-line poem about Lake Tanganyika:\n\nDeep beneath the Congo's shade,\nLies Tanganyika, secrets unmade,\nA sapphire ocean, ancient and swayed.",
+              "thought": null,
+              "source": "assistant_agent",
+              "type": "AssistantMessage"
+            }
+          ]
+        }
+      },
+      "message_buffer": []
+    },
+    "RoundRobinGroupChatManager": {
+      "type": "RoundRobinManagerState",
+      "version": "1.0.0",
+      "message_thread": [
+        {
+          "id": "3757d392-82e5-4530-bf58-f9a8c044e88c",
+          "source": "user",
+          "models_usage": null,
+          "metadata": {},
+          "created_at": "2025-11-23T22:32:08.236264+00:00",
+          "content": "Write a beautiful poem 3-line about lake tangayika",
+          "type": "TextMessage"
+        },
+        {
+          "id": "75316f0f-0409-48d4-8deb-b5046993b3db",
+          "source": "assistant_agent",
+          "models_usage": {
+            "prompt_tokens": 42,
+            "completion_tokens": 41
+          },
+          "metadata": {},
+          "created_at": "2025-11-23T22:32:09.593026+00:00",
+          "content": "Here's a 3-line poem about Lake Tanganyika:\n\nDeep beneath the Congo's shade,\nLies Tanganyika, secrets unmade,\nA sapphire ocean, ancient and swayed.",
+          "type": "TextMessage"
+        }
+      ],
+      "current_turn": 0,
+      "next_speaker_index": 0
+    }
+  }
+}
